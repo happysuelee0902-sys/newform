@@ -1516,7 +1516,7 @@ p, span, a, label, small, strong {
             rgba(8, 22, 39, 0.65) 55%,
             rgba(8, 22, 39, 0.20) 100%
         ),
-        url('./newform/images/mainbaner1.png');
+        url('/images/mainbaner1.png');
 
     background-position: center, 70% center;
     background-size: cover;
@@ -1546,7 +1546,7 @@ p, span, a, label, small, strong {
                 rgba(8,22,39,0.80) 55%,
                 rgba(8,22,39,0.52) 100%
             ),
-            url('./newform/images/mainbaner1.png');
+            url('/images/mainbaner1.png');
 
         background-position: center, 65% center;
     }
@@ -1562,7 +1562,7 @@ p, span, a, label, small, strong {
             rgba(8,22,39,0.75) 45%,
             rgba(8,22,39,0.25) 100%
         ),
-        url('./newform/images/mainbaner2.png');
+        url('/images/mainbaner2.png');
 
     background-position: center, 65% 43%;
     background-size: cover;
@@ -1581,7 +1581,7 @@ p, span, a, label, small, strong {
             rgba(8,22,39,0.83) 50%,
             rgba(8,22,39,0.40) 100%
         ),
-        url('./newform/images/hand.jpg');
+        url('/images/hand.jpg');
 
     background-size: cover;
     background-position: center;
