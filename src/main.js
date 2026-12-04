@@ -352,23 +352,47 @@ window.addEventListener("hashchange", showPage);
 // 교리 영상
 // ============================================
 
+
 function sermonCard(sermon, index) {
-    const id = getYoutubeId(sermon.youtube);
+    const videoId = getYoutubeId(sermon.youtube);
+
     return `
         <article class="sermon-card">
-            <button class="sermon-image" data-video="${index}" aria-label="${escapeHTML(sermon.title)} 영상 열기">
-                ${id ? `<img src="https://img.youtube.com/vi/${id}/hqdefault.jpg" alt="${escapeHTML(sermon.title)} 썸네일" loading="lazy">` : ""}
+            <button
+                type="button"
+                class="sermon-image"
+                data-video="${index}"
+                aria-label="${escapeHTML(sermon.title)} 영상 열기"
+            >
+                ${videoId ? `
+                    <img
+                        src="https://img.youtube.com/vi/${videoId}/hqdefault.jpg"
+                        alt="${escapeHTML(sermon.title)} 썸네일"
+                        loading="lazy"
+                    >
+                ` : ""}
+
                 <span class="play-icon">▶</span>
             </button>
+
             <div class="sermon-info">
-                <span class="sermon-category">${escapeHTML(sermon.category)}</span>
-                ${sermon.sample ? '<span class="sample-tag">예시</span>' : ""}
+                <span class="sermon-category">
+                    ${escapeHTML(sermon.category)}
+                </span>
+
+                ${sermon.sample
+                    ? '<span class="sample-tag">예시</span>'
+                    : ''}
+
                 <h3>${escapeHTML(sermon.title)}</h3>
-                <span class="sermon-date">${escapeHTML(sermon.date)}</span>
+                <span class="sermon-date">
+                    ${escapeHTML(sermon.date)}
+                </span>
             </div>
         </article>
     `;
 }
+
 
 function renderSermons() {
     const homeSermons = document.getElementById("homeSermons");
@@ -820,3 +844,4 @@ document.querySelectorAll(".book-viewer").forEach(async viewer => {
         console.error(error);
     }
 });
+

@@ -25,7 +25,7 @@
     <header class="site-header">
         <div class="container header-inner">
            <a href="#home" class="logo logo-wordmark">
-    <img src="%BASE_URL%logo-main.webp.png" alt="소개팅교 로고" class="logo-image-main">
+  <img src="./public/logo-main.webp.png" alt="소개팅교 로고" class="logo-image-main">
 </a>
 
             <button class="menu-toggle" id="menuToggle"
@@ -122,7 +122,7 @@
 <!-- 말씀을 기록하는 성도들 -->
 <div class="worship-photo">
     <img
-        src="%BASE_URL%images/write.jpg"
+        src="./public/images/write.jpg"
         alt="말씀을 기록하는 성도들의 모습"
         loading="lazy"
     >
@@ -204,7 +204,7 @@
                 <div class="intro-layout">
                     <div class="intro-photo">
     <img
-        src="%BASE_URL%images/host.jpeg"
+        src="./public/images/host.jpeg"
         alt="소개팅교 이수경 목사"
         loading="lazy"
     >
@@ -291,7 +291,7 @@
 <!-- 구정전 -->
 <section class="page" id="old">
 
-    ㅜ<div class="sub-hero">
+    <div class="sub-hero">
         <div class="container">
             <p>THE OLD SCRIPTURE</p>
             <h1>구정전</h1>
@@ -326,13 +326,13 @@
 
         <!-- PDF 버튼 -->
         <div class="pdf-actions">
-            <a href="%BASE_URL%old-scripture.pdf"
+            <a href="./public/new-scripture.pdf"
                target="_blank"
                rel="noopener">
                 새 창에서 읽기 ↗
             </a>
 
-            <a href="%BASE_URL%old-scripture.pdf"
+            <a href="./public/old-scripture.pdf"
                download="구정전.pdf">
                 경전 내려받기 ↓
             </a>
@@ -498,7 +498,7 @@
     <footer class="site-footer">
         <div class="container footer-main">
          <div class="footer-brand">
-    <img src="%BASE_URL%logo-main.webp.png"
+    <img src="./public/logo-main.webp.png"
          alt="소개팅교 로고"
          class="logo-image-main">
     <p>THE BLIND DATE SOCIETY</p>
@@ -531,6 +531,53 @@
     </dialog>
 
     <script type="module" src="./src/main.js"></script>
+
+<script>
+(function () {
+    function showPage() {
+        const name = location.hash.slice(1).split("/")[0] || "home";
+        const target = document.getElementById(name);
+
+        const pageName =
+            target && target.classList.contains("page")
+                ? name
+                : "home";
+
+        document.querySelectorAll(".page").forEach(page => {
+            page.classList.toggle("active", page.id === pageName);
+        });
+
+        document.querySelectorAll(".main-nav a").forEach(link => {
+            link.classList.toggle(
+                "active",
+                link.getAttribute("href") === "#" + pageName
+            );
+        });
+
+        const nav = document.getElementById("mainNav");
+        if (nav) nav.classList.remove("open");
+
+        window.scrollTo(0, 0);
+    }
+
+    window.addEventListener("hashchange", showPage);
+
+    document.addEventListener("click", function (event) {
+        const link = event.target.closest('a[href^="#"]');
+        if (!link) return;
+
+        const hash = link.getAttribute("href");
+        if (!hash || hash === "#") return;
+
+        if (location.hash === hash) {
+            showPage();
+        }
+    });
+
+    showPage();
+})();
+</script>
+
 </body>
 
 </html>

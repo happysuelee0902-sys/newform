@@ -1447,14 +1447,14 @@ textarea:focus-visible {
 .sub-hero h1,
 .section-heading h2,
 .large-heading {
-    font-family: "Adobe에서 제공한 CSS 폰트명", sans-serif;
+    font-family: "rixgwangalli-pro", sans-serif;
     font-weight: 100;
 }
 /* 소개팅교 홈페이지 전체 폰트 통일 */
 
 :root {
-    --sans: "Adobe에서 제공한 폰트명", sans-serif;
-    --serif: "Adobe에서 제공한 폰트명", sans-serif;
+    --sans: "rixgwangalli-pro", sans-serif;
+    --serif: "rixgwangalli-pro", sans-serif;
 }
 
 html,
@@ -1466,7 +1466,7 @@ textarea,
 select,
 h1, h2, h3, h4, h5, h6,
 p, span, a, label, small, strong {
-    font-family: "Adobe에서 제공한 폰트명", sans-serif !important;
+    font-family: "rixgwangalli-pro", sans-serif !important;
     font-weight: 100 !important;
 }/* 상단 메뉴 가독성 */
 .main-nav a {
@@ -2108,4 +2108,25 @@ textarea,
 select {
     font-family: "rixgwangalli-pro", sans-serif !important;
     font-weight: 100 !important;
+}
+/* 상단 메뉴 정상 작동 */
+
+.site-header {
+    position: relative;
+    z-index: 100;
+}
+
+.main-nav a {
+    position: relative;
+    z-index: 101;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
 }
