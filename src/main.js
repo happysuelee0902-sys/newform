@@ -319,19 +319,7 @@ function showPage() {
 
     closeMenu();
 
-    if (validPage === "old" || validPage === "new") {
-        const parts = hash.split("/");
-
-        const bookIndex = Number(parts[1] || 0);
-        const chapterIndex = Number(parts[2] || 0);
-
-        renderScripture(
-            validPage,
-            bookIndex,
-            chapterIndex
-        );
-    }
-
+  
     const titles = {
         home: "소개팅교",
         about: "소개팅교 안내",
@@ -855,6 +843,7 @@ document.querySelectorAll(".book-viewer").forEach(async viewer => {
     }
 });
 
+
 import { defineConfig } from 'vite';
 
 export default defineConfig({
@@ -866,3 +855,4 @@ export default defineConfig({
         strictPort: true
     }
 });
+
