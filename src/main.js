@@ -854,3 +854,15 @@ document.querySelectorAll(".book-viewer").forEach(async viewer => {
         console.error(error);
     }
 });
+
+import { defineConfig } from 'vite';
+
+export default defineConfig({
+    base: '/newform/',
+    server: {
+        host: true,
+        port: 5173,
+        open: true,
+        strictPort: true
+    }
+});
