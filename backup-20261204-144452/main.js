@@ -15,24 +15,24 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
 const sermons = [
     {
-        title: "제1강 | 주선자는 누구인가",
+        title: "제1강 | 주선자의 사명",
         category: "정기 가르침",
         date: "소개팅교 공식 강의",
-        youtube: "https://www.youtube.com/watch?v=8OJ6x0iHsvk",
+        youtube: "https://www.youtube.com/watch?v=ZDioCUnb3MY",
         sample: false
     },
     {
-        title: "제2강 | 첫 만남의 가르침",
+        title: "제2강 | 호감의 분멸",
         category: "정기 가르침",
         date: "소개팅교 공식 강의",
-        youtube: "https://www.youtube.com/watch?v=6KSNY7_Gdu4",
+        youtube: "https://www.youtube.com/watch?v=6eFtybm1CLg",
         sample: false
     },
     {
-        title: "제3강 | 소개팅에서의 행위",
+        title: "제3강 | 소개팅에서의 예법",
         category: "정기 가르침",
         date: "소개팅교 공식 강의",
-        youtube: "https://www.youtube.com/watch?v=4gYCXj4SHWQ",
+        youtube: "https://www.youtube.com/watch?v=Tozbwh6ac4k",
         sample: false
     },
     {

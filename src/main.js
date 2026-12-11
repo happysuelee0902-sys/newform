@@ -18,21 +18,21 @@ const sermons = [
         title: "제1강 | 주선자는 누구인가",
         category: "정기 가르침",
         date: "소개팅교 공식 강의",
-        youtube: "https://www.youtube.com/watch?v=8OJ6x0iHsvk",
+        youtube: "https://youtu.be/ZDioCUnb3MY?si=2VbtUhjsUpucm67M",
         sample: false
     },
     {
         title: "제2강 | 첫 만남의 가르침",
         category: "정기 가르침",
         date: "소개팅교 공식 강의",
-        youtube: "https://www.youtube.com/watch?v=6KSNY7_Gdu4",
+        youtube: "https://youtu.be/6eFtybm1CLg?si=-aUgTuxyX-r7l26f",
         sample: false
     },
     {
         title: "제3강 | 소개팅에서의 행위",
         category: "정기 가르침",
         date: "소개팅교 공식 강의",
-        youtube: "https://www.youtube.com/watch?v=4gYCXj4SHWQ",
+        youtube: "https://youtu.be/Tozbwh6ac4k?si=g60ReSiW7wwTJEUz",
         sample: false
     },
     {
